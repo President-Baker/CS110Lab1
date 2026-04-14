@@ -1,0 +1,39 @@
+.pfp {
+    max-width: 150px;
+    height: 13em; 
+    object-fit: cover;
+}
+
+.icon {
+    max-width: 50px;
+}
+
+h1, h2 {
+    color: navy;
+    font-family: serif;
+    margin: 10px;
+}
+
+ul, p {
+    font-family: monospace;
+    font-size: x-large;
+    margin: 10px;
+}
+
+body {
+    background-color: #FF932B;
+}
+
+.navigation {
+    display: flex;
+    text-align: center;
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 2em;
+}
+
+.nav-button {
+    gap: 20px;
+    margin-left: 1em;
+    margin-right: 1em;
+}

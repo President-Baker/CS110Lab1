@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="./styles.css">
+    <title>&#10024 Computer Graphics &#10024</title>
+</head>
+
+<body>
+    <div class="banner">
+    <h1>Computer Graphics: Making Digital Worlds</h1>
+    <nav>
+        <div class="navigation">
+        <div class="nav-button">
+            <a href="../index.html">Home</a>
+        </div>
+        <div class="nav-button">
+            <a href="./hobby.html">Hobby</a>
+        </div>
+        </div>
+    </nav>
+    </div>
+
+    <div class="main-content">
+    <!--Introduction to graphical APIs like OpenGL-->
+    <section>
+        <div class="heading">
+            <h2>Graphical APIs</h2>
+        </div>
+
+        <div class="container">
+            <div class="card">
+                <img src="./opengl-logo.png" alt="OpenGL Graphical API logo">
+            </div>
+            <div class="card">
+                <img src="./Vulkan_logo.png" alt="Vulkan Graphical API logo">
+            </div>
+        </div>
+
+        <div class="sub-content">
+            <p>Something that I like to study and learn about in my free time is computer graphics!</p>
+            <p>Large game engines like Unity and Unreal are quite popular, but the underlying mechanics of such engines are rather complex</p>
+            <p>These graphics engines are created using graphical APIs, and the API that I am learning is called OpenGL.</p>
+            <p>OpenGL is a widely used graphical API for many purposes, ranging from games, to web browsers, even medical devices!</p>
+        </div>
+    </section>
+
+    <!--Application of Linear Algebra in programming-->
+    <section>
+        <div class="heading">
+            <h2>A Peak Under the Hood</h2>
+        </div>
+
+        <div class="sub-content">
+            <p>I won't go too in depth, but to give a little peak into how this kind of graphical API works for 3-D graphics here's a diagram from an OpenGL tutorial explaining what happens.</p>
+            <p>As shown in the diagram, we create shapes in the screen space and then use a series of orthoganal projections to make things 'look' 3-D!</p>
+        </div>
+
+        <div class="example">
+            <img src="./GraphicsProjectionDiagram.png" alt="Diagram showing how to achieve a 3D effect through matrix projections">
+            <p>Screenshot taken from: <a href="https://learnopengl.com/Getting-started/Coordinate-Systems">Learn OpenGL</a></p>
+        </div>
+    </section>
+
+    <!--Examples of things that can be made-->
+    <section>
+        <div class="heading">
+            <h2>Examples</h2>
+        </div>
+        <div class="sub-content">
+            <p>For an example of what you can make, here's a small clip of someone using procedural generation in OpenGL to make terrain!</p>
+        </div>
+
+        <div class="container">
+            <div class="video-card">
+                <video controls>
+                    <source src="./OpenGLClip.mp4" type="video/mp4"></video>
+                </video>
+                <p><a href="https://www.youtube.com/watch?v=S5EBWItj8Gc">Video credit</a></p>
+            </div>
+            <div class="video-card">
+            </div>
+        </div>
+    </section>
+    </div>
+
+    <br>
+    <section class="form-area">
+        <div>
+            <h2>Want to Learn More? Fill in your info below :D</h2>
+        </div>
+
+        <div>
+            <form>
+                <p>
+                    <label for="firstname">First name: </label>
+                    <input type="text" id="firstname"> <br>
+
+                    <label for="lastname">Last name: </label>
+                    <input type="text" id="lastname"> <br>
+
+                    <label for="email">Email: </label>
+                    <input type="text" id="email"> <br>
+
+                    <input type="submit">
+                </p>
+            </form>
+        </div>
+    </section>
+</body>
+
+</html>
